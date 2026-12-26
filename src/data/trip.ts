@@ -23,7 +23,7 @@ export const dayOrder: string[] = [
 export const stays: Stay[] = [
   { base: 'shibuya', name: 'ART HOTELS SHIBUYA', from: '2027-04-13', to: '2027-04-18', booked: true, lat: 35.6835185, lng: 139.6841075, exact: true },
   { base: 'kyoto', name: 'Hotel Vista Premio Kyoto Kawaramachi', from: '2027-04-18', to: '2027-04-23', booked: true, lat: 35.0062, lng: 135.769 },
-  { base: 'tokyo2', name: 'מלון בשיבויה (טרם נבחר)', from: '2027-04-23', to: '2027-04-25', booked: false, lat: 35.658, lng: 139.7016, near: 'Shibuya Station' },
+  { base: 'tokyo2', name: 'MEGUROHOLIC HOTEL', from: '2027-04-23', to: '2027-04-25', booked: true, lat: 35.63487121557072, lng: 139.71396736560305, exact: true },
 ];
 
 export const areas: Record<AreaId, Area> = {
@@ -37,8 +37,7 @@ export const areas: Record<AreaId, Area> = {
 
 export const tasks: { id: string; text: string }[] = [
   { id: 'flight', text: 'להזמין טיסה חזרה ב-25.4 ולבדוק אם היא מ-Narita או Haneda' },
-  { id: 'hotel', text: 'לבחור ולהזמין מלון בשיבויה (עד 7 דקות מהתחנה) ל-23–25.4 עם ביטול חינם' },
-  { id: 'cancel', text: 'לבדוק את מועדי הביטול בשיבויה ובקיוטו' },
+  { id: 'cancel', text: 'לבדוק את מועדי הביטול במלונות (שיבויה, קיוטו ומגורו)' },
   { id: 'luggage', text: 'לתאם שליחת מזוודות (17.4 לקיוטו, 22.4 לטוקיו) ולוודא שהמלונות מקבלים' },
   { id: 'teamlab', text: 'כרטיסים ל-teamLab Borderless (אופציונלי, 24.4)' },
   { id: 'fuji', text: 'מושבים ב-Fuji Excursion' },
