@@ -1,0 +1,139 @@
+{
+  "title": "Japan 2027: choose the look",
+  "question": "The roll assigned Noren Indigo. Keep it, take an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Noren Indigo",
+      "kicker": "THE ROLL",
+      "lineage": "Indigo-dyed shop curtains and tenugui cloth",
+      "thesis": "Each day is a curtain you part: daytime in white cloth, evening in deep indigo.",
+      "palette": ["#16335c", "#f7f8f6", "#e4572e", "#8fb3c9"],
+      "materials": ["resist-dyed flat shapes", "split cloth panels"],
+      "viewport": "Day strip as hanging panels, then today's title, the next stop, a map and the day timeline.",
+      "risk": "Turns into Japan souvenir decoration if the cloth idea is overplayed.",
+      "raised": [
+        { "from": "operate-c-emission-line-rail", "raise": "One continuous day line carries time, with solid, dashed and struck states." },
+        { "from": "digital-design-canon-dark-first-developer-console", "raise": "Night mode is a designed state with its own contrast, not an inversion." },
+        { "from": "crouwel-grid-specimen", "raise": "Numerals and dates sit on one strict shared grid." }
+      ],
+      "wireframe": { "cols": 6, "rows": 12, "regions": [
+        { "label": "day curtains", "x": 0, "y": 0, "w": 6, "h": 2, "accent": true },
+        { "label": "today + next stop", "x": 0, "y": 2, "w": 6, "h": 2 },
+        { "label": "map with route", "x": 0, "y": 4, "w": 6, "h": 3 },
+        { "label": "day / rest / evening", "x": 0, "y": 7, "w": 6, "h": 4 },
+        { "label": "tabs", "x": 0, "y": 11, "w": 6, "h": 1 }
+      ] }
+    },
+    {
+      "id": "model-pick",
+      "label": "Station Signs",
+      "kicker": "IMPECCABLE\u2019S PICK",
+      "lineage": "Japanese rail wayfinding",
+      "thesis": "The trip is a rail line: every day a line colour, every stop a numbered station.",
+      "palette": ["#ffffff", "#111418", "#00813b", "#f39700", "#0079c2"],
+      "materials": ["line colours", "station numbering"],
+      "viewport": "Today's line drawn with numbered stations beside the map.",
+      "risk": "Very clear, but the most common idea for a Japan trip site.",
+      "wireframe": { "cols": 6, "rows": 12, "regions": [
+        { "label": "line + day picker", "x": 0, "y": 0, "w": 6, "h": 2, "accent": true },
+        { "label": "map", "x": 0, "y": 2, "w": 6, "h": 4 },
+        { "label": "station list", "x": 0, "y": 6, "w": 6, "h": 5 },
+        { "label": "tabs", "x": 0, "y": 11, "w": 6, "h": 1 }
+      ] }
+    },
+    {
+      "id": "challenger-jcard",
+      "label": "Mixtape Side A / B",
+      "verdict": "competitive",
+      "lineage": "Hand-lettered cassette inlay",
+      "thesis": "Every day is a tape: side A is daytime, side B is the evening.",
+      "palette": ["#f8f8f4", "#1d3fa6", "#c8102e", "#6b6b6b"],
+      "materials": ["ballpoint blue", "ruled inlay card"],
+      "viewport": "Day spine list, then a two-sided tracklist with times.",
+      "case": "Day and evening map well to two sides; maps and photos fit less naturally.",
+      "risk": "Handwritten Hebrew hurts reading outdoors.",
+      "wireframe": { "cols": 6, "rows": 12, "regions": [
+        { "label": "day spines", "x": 0, "y": 0, "w": 6, "h": 2, "accent": true },
+        { "label": "side A: day", "x": 0, "y": 2, "w": 6, "h": 4 },
+        { "label": "side B: evening", "x": 0, "y": 6, "w": 6, "h": 3 },
+        { "label": "map", "x": 0, "y": 9, "w": 6, "h": 3 }
+      ] }
+    },
+    {
+      "id": "challenger-manual",
+      "label": "Tabbed Manual",
+      "verdict": "competitive",
+      "lineage": "Software manual with divider tabs",
+      "thesis": "One bold colour and side tab per city, content on clear leaves above it.",
+      "palette": ["#f2b600", "#0f7c74", "#4b3fa0", "#f4f5f3"],
+      "materials": ["coloured dividers", "acetate leaves"],
+      "viewport": "City tabs on the edge, the day sheet over a full colour board.",
+      "case": "Cities map cleanly to tabs; layered sheets cost space on a phone.",
+      "risk": "Feels like reference paperwork more than a trip.",
+      "wireframe": { "cols": 6, "rows": 12, "regions": [
+        { "label": "city tabs", "x": 5, "y": 0, "w": 1, "h": 12, "accent": true },
+        { "label": "day header", "x": 0, "y": 0, "w": 5, "h": 3 },
+        { "label": "schedule sheet", "x": 0, "y": 3, "w": 5, "h": 5 },
+        { "label": "map sheet", "x": 0, "y": 8, "w": 5, "h": 4 }
+      ] }
+    },
+    {
+      "id": "challenger-spectro",
+      "label": "Spectral Rail",
+      "verdict": "declined",
+      "lineage": "Glass spectrogram plate",
+      "thesis": "Time as hairlines on one rail.",
+      "palette": ["#2a2c2f", "#e8e2d4", "#f5c400"],
+      "materials": ["hairlines", "grey continuum"],
+      "viewport": "A single calibrated rail.",
+      "risk": "Hairlines vanish in sunlight.",
+      "case": "Too technical for a trip used outdoors.",
+      "kept": "State shown by line form, not colour alone."
+    },
+    {
+      "id": "challenger-console",
+      "label": "Dark Console",
+      "verdict": "declined",
+      "lineage": "Developer consoles",
+      "thesis": "Graphite panels and seams.",
+      "palette": ["#16181c", "#8b949e", "#58a6ff"],
+      "materials": ["graphite", "hairline seams"],
+      "viewport": "Tiled panels.",
+      "risk": "Feels like work, not travel.",
+      "case": "Loses both on audience fit and clarity.",
+      "kept": "A properly designed night mode."
+    },
+    {
+      "id": "challenger-specimen",
+      "label": "Grid Specimen",
+      "verdict": "declined",
+      "lineage": "Wim Crouwel grid lettering",
+      "thesis": "Dates built on a visible grid.",
+      "palette": ["#ffffff", "#e63312", "#9ecbe8"],
+      "materials": ["construction grid"],
+      "viewport": "Huge grid-built date.",
+      "risk": "Grid letterforms do not carry to Hebrew.",
+      "case": "Loses on Hebrew readability.",
+      "kept": "One strict grid for numerals."
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "buildPath": { "value": "code" },
+  "canon": true,
+  "canonCard": {
+    "label": "A standard travel app",
+    "thesis": "Cards, photos and a map, in the familiar layout, done well.",
+    "palette": ["#ffffff", "#1f2933", "#e4572e"],
+    "materials": ["clean grid", "large photos"],
+    "viewport": "Photo header, day list, map, bottom tabs.",
+    "risk": "Looks like many other trip planners.",
+    "wireframe": { "cols": 6, "rows": 12, "regions": [
+      { "label": "photo header", "x": 0, "y": 0, "w": 6, "h": 3, "accent": true },
+      { "label": "schedule cards", "x": 0, "y": 3, "w": 6, "h": 5 },
+      { "label": "map", "x": 0, "y": 8, "w": 6, "h": 3 },
+      { "label": "tabs", "x": 0, "y": 11, "w": 6, "h": 1 }
+    ] }
+  },
+  "steer": true
+}
